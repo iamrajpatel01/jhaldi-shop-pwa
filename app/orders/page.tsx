@@ -33,7 +33,7 @@ export default function OrdersPage() {
   const fetchOrders = async () => {
     if (!shop?.id) return;
     try {
-      const response = await api.get(`/orders/shop/${shop.id}`);
+      const response = await api.get(`/shops/${shop.id}/orders`);
       setOrders(response.data);
     } catch (error) {
       console.error('Failed to fetch orders:', error);
