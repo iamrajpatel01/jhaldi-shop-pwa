@@ -39,7 +39,7 @@ export default function LoginPage() {
     try {
       const response = await api.post('/auth/verify-otp', { 
         phone: phoneNumber, 
-        code: otp,
+        otp: otp,
         role: 'SHOP_OWNER' 
       });
       
